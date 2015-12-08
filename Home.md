@@ -1,4 +1,4 @@
-Welcome to the PacksShop wiki!
+Welcome to the PacksShop wiki! (In creation)
 
 # Installation
 To show the installation informations, go here
